@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://mq3auqjmb6y4"]
+
+[ext_resource type="Script" uid="uid://ds3t556lqfa5e" path="res://Scripts/crank.gd" id="1_wditd"]
+[ext_resource type="Texture2D" uid="uid://dmwdjavhjo3tf" path="res://lever.png" id="2_tkptf"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rrneo"]
+atlas = ExtResource("2_tkptf")
+region = Rect2(0, 0, 64, 46)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rh4jp"]
+atlas = ExtResource("2_tkptf")
+region = Rect2(64, 0, 64, 46)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_owcch"]
+atlas = ExtResource("2_tkptf")
+region = Rect2(0, 46, 64, 46)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gg46c"]
+atlas = ExtResource("2_tkptf")
+region = Rect2(64, 46, 64, 46)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ykwj2"]
+atlas = ExtResource("2_tkptf")
+region = Rect2(0, 92, 64, 46)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hp318"]
+atlas = ExtResource("2_tkptf")
+region = Rect2(0, 92, 64, 46)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2c06x"]
+atlas = ExtResource("2_tkptf")
+region = Rect2(0, 0, 64, 46)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3cb8e"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rrneo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rh4jp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_owcch")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gg46c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ykwj2")
+}],
+"loop": 0,
+"name": &"flip",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hp318")
+}],
+"loop": 1,
+"name": &"flipped",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2c06x")
+}],
+"loop": 1,
+"name": &"not_flipped",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0f71p"]
+size = Vector2(41, 69)
+
+[node name="Lever" type="Node2D" unique_id=1443188125]
+script = ExtResource("1_wditd")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1469624463]
+sprite_frames = SubResource("SpriteFrames_3cb8e")
+animation = &"flip"
+
+[node name="Area2D" type="Area2D" parent="." unique_id=794202692]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1060548913]
+position = Vector2(-1.5, -15.5)
+shape = SubResource("RectangleShape2D_0f71p")

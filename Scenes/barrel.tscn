@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://6phviyb0ep6b"]
+
+[ext_resource type="Texture2D" uid="uid://d05fvlqgsoj7m" path="res://Assets/Tilemaps/Dungeon Tile Set.png" id="1_3w4xy"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m5w3l"]
+atlas = ExtResource("1_3w4xy")
+region = Rect2(160, 192, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0f71p"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m5w3l")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_wo2o8"]
+radius = 8.0
+height = 16.0
+
+[node name="Barrel" type="Node2D" unique_id=726583238]
+position = Vector2(8, -8)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1631889444]
+position = Vector2(-8, 8)
+sprite_frames = SubResource("SpriteFrames_0f71p")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=617393511]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1754824622]
+position = Vector2(-8, 8)
+shape = SubResource("CapsuleShape2D_wo2o8")

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dwnc11g7tlua7"
+path="res://.godot/imported/Loop_Mechanical Pack Vol 1_Clockwork Machine_Slow Stutter.wav-7b23f58d53217e3685dd42a726ef8625.sample"
+
+[deps]
+
+source_file="res://Music/Sound Effects/Mechanical Pack Vol 1/Loops/Loop_Mechanical Pack Vol 1_Clockwork Machine_Slow Stutter.wav"
+dest_files=["res://.godot/imported/Loop_Mechanical Pack Vol 1_Clockwork Machine_Slow Stutter.wav-7b23f58d53217e3685dd42a726ef8625.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

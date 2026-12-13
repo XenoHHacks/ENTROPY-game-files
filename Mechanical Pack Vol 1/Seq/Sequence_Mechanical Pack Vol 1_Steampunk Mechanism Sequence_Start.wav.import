@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://clpwettd8qhmr"
+path="res://.godot/imported/Sequence_Mechanical Pack Vol 1_Steampunk Mechanism Sequence_Start.wav-3e9b6ec7a78616776c6c0c1ea2890e86.sample"
+
+[deps]
+
+source_file="res://Music/Sound Effects/Mechanical Pack Vol 1/Seq/Sequence_Mechanical Pack Vol 1_Steampunk Mechanism Sequence_Start.wav"
+dest_files=["res://.godot/imported/Sequence_Mechanical Pack Vol 1_Steampunk Mechanism Sequence_Start.wav-3e9b6ec7a78616776c6c0c1ea2890e86.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

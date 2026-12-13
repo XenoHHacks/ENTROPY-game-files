@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c3tb0jo7xb0mj"
+path="res://.godot/imported/Mystericus Apparatus02.mp3-ceb1891e5411e59ed99ea5e6344b1de8.mp3str"
+
+[deps]
+
+source_file="res://Music/Sound Effects/Mystericus Apparatus/mp3/Mystericus Apparatus02.mp3"
+dest_files=["res://.godot/imported/Mystericus Apparatus02.mp3-ceb1891e5411e59ed99ea5e6344b1de8.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

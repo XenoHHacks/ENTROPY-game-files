@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://c6venpmx5do8y"]
+
+[ext_resource type="Texture2D" uid="uid://dhcoedgt6smsa" path="res://Assets/Clockwork_City by bubbabba/Props/street_bench_cast_iron_animated.png" id="1_qiqyo"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0f71p"]
+size = Vector2(46, 13)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dde3y"]
+atlas = ExtResource("1_qiqyo")
+region = Rect2(0, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0417h"]
+atlas = ExtResource("1_qiqyo")
+region = Rect2(48, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uxs7d"]
+atlas = ExtResource("1_qiqyo")
+region = Rect2(96, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gi64s"]
+atlas = ExtResource("1_qiqyo")
+region = Rect2(144, 0, 48, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0f71p"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dde3y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0417h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uxs7d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gi64s")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 3.0
+}]
+
+[node name="platform" type="AnimatableBody2D" unique_id=210401165]
+collision_layer = 3
+collision_mask = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1003586512]
+position = Vector2(0, 10.5)
+shape = SubResource("RectangleShape2D_0f71p")
+one_way_collision = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1734819796]
+sprite_frames = SubResource("SpriteFrames_0f71p")
+frame_progress = 0.5388144

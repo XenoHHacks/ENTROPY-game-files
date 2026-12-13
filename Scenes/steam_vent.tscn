@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://b82grmq13u64e"]
+
+[ext_resource type="Texture2D" uid="uid://b3kdrmayr2qbp" path="res://Assets/Clockwork_City by bubbabba/Animations/steam_vent_puffing.png" id="1_78vtv"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kbm5r"]
+atlas = ExtResource("1_78vtv")
+region = Rect2(0, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4pu1x"]
+atlas = ExtResource("1_78vtv")
+region = Rect2(16, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_urdjn"]
+atlas = ExtResource("1_78vtv")
+region = Rect2(32, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n8evm"]
+atlas = ExtResource("1_78vtv")
+region = Rect2(48, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7rsu3"]
+atlas = ExtResource("1_78vtv")
+region = Rect2(64, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sm6pr"]
+atlas = ExtResource("1_78vtv")
+region = Rect2(80, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fguqi"]
+atlas = ExtResource("1_78vtv")
+region = Rect2(96, 0, 16, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v54xk"]
+atlas = ExtResource("1_78vtv")
+region = Rect2(112, 0, 16, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0f71p"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kbm5r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4pu1x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_urdjn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n8evm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7rsu3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sm6pr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fguqi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v54xk")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 20.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3cb8e"]
+size = Vector2(10, 13)
+
+[node name="SteamVent" type="Node2D" unique_id=664366892]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=532353612]
+sprite_frames = SubResource("SpriteFrames_0f71p")
+autoplay = "default"
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1742890013]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1919911300]
+position = Vector2(0, 9.5)
+shape = SubResource("RectangleShape2D_3cb8e")

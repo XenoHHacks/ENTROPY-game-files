@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://ctkjekb1bl612"
+path="res://.godot/imported/Loop_Mechanical Pack Vol 1_Large Wooden Device Turning with Creaks.wav-860651c1d92d063c58c2bf49d4b24244.sample"
+
+[deps]
+
+source_file="res://Music/Sound Effects/Mechanical Pack Vol 1/Loops/Loop_Mechanical Pack Vol 1_Large Wooden Device Turning with Creaks.wav"
+dest_files=["res://.godot/imported/Loop_Mechanical Pack Vol 1_Large Wooden Device Turning with Creaks.wav-860651c1d92d063c58c2bf49d4b24244.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

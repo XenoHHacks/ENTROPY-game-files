@@ -1,0 +1,230 @@
+[gd_scene format=3 uid="uid://bh7qt720pa4o8"]
+
+[ext_resource type="Script" uid="uid://bubkbod31lfj6" path="res://Scripts/steambot.gd" id="1_jj7y4"]
+[ext_resource type="Texture2D" uid="uid://7pjnfprr4lww" path="res://Assets/Pixel Art/Steampunk_Robot.png" id="2_paq7w"]
+[ext_resource type="PackedScene" uid="uid://beky54luxp3ij" path="res://Scenes/damagezone.tscn" id="3_jj7y4"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1614a"]
+atlas = ExtResource("2_paq7w")
+region = Rect2(64, 128, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e18jg"]
+atlas = ExtResource("2_paq7w")
+region = Rect2(32, 128, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0xxb3"]
+atlas = ExtResource("2_paq7w")
+region = Rect2(96, 128, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f4si1"]
+atlas = ExtResource("2_paq7w")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5gljc"]
+atlas = ExtResource("2_paq7w")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ax0hn"]
+atlas = ExtResource("2_paq7w")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ht5cv"]
+atlas = ExtResource("2_paq7w")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rns00"]
+atlas = ExtResource("2_paq7w")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jj7y4"]
+atlas = ExtResource("2_paq7w")
+region = Rect2(128, 128, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aiwxb"]
+atlas = ExtResource("2_paq7w")
+region = Rect2(128, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_paq7w"]
+atlas = ExtResource("2_paq7w")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vblni"]
+atlas = ExtResource("2_paq7w")
+region = Rect2(32, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e388w"]
+atlas = ExtResource("2_paq7w")
+region = Rect2(64, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r4o34"]
+atlas = ExtResource("2_paq7w")
+region = Rect2(96, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y26kt"]
+atlas = ExtResource("2_paq7w")
+region = Rect2(128, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c7ij5"]
+atlas = ExtResource("2_paq7w")
+region = Rect2(0, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_psnrq"]
+atlas = ExtResource("2_paq7w")
+region = Rect2(32, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kh8cv"]
+atlas = ExtResource("2_paq7w")
+region = Rect2(64, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_555id"]
+atlas = ExtResource("2_paq7w")
+region = Rect2(96, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xq7bh"]
+atlas = ExtResource("2_paq7w")
+region = Rect2(128, 96, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_10642"]
+atlas = ExtResource("2_paq7w")
+region = Rect2(0, 128, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jfhyh"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1614a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e18jg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0xxb3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e18jg")
+}],
+"loop": 1,
+"name": &"death",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f4si1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5gljc")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ax0hn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ht5cv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rns00")
+}],
+"loop": 1,
+"name": &"parry",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jj7y4")
+}],
+"loop": 1,
+"name": &"stunned",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aiwxb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_paq7w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vblni")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e388w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r4o34")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y26kt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c7ij5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_psnrq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kh8cv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_555id")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xq7bh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_10642")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 10.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_0f71p"]
+radius = 9.0
+height = 24.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_onqts"]
+radius = 8.0
+height = 20.0
+
+[node name="SteamBot" type="CharacterBody2D" unique_id=979632973]
+motion_mode = 1
+script = ExtResource("1_jj7y4")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1094198109]
+position = Vector2(-1.009742e-28, 0)
+scale = Vector2(0.78125006, 0.71875)
+sprite_frames = SubResource("SpriteFrames_jfhyh")
+animation = &"parry"
+autoplay = "idle"
+frame = 2
+frame_progress = 1.0
+
+[node name="damagezone" parent="." unique_id=950567869 instance=ExtResource("3_jj7y4")]
+
+[node name="DamageShape" type="CollisionShape2D" parent="damagezone" unique_id=371183776]
+position = Vector2(0, 1)
+shape = SubResource("CapsuleShape2D_0f71p")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1271117802]
+position = Vector2(0, 2)
+shape = SubResource("CapsuleShape2D_onqts")
+
+[node name="RayCastR" type="RayCast2D" parent="." unique_id=299634281]
+position = Vector2(0, 5)
+target_position = Vector2(12, 0)
+
+[node name="RayCastL" type="RayCast2D" parent="." unique_id=2083571226]
+position = Vector2(0, 5)
+target_position = Vector2(-12, 0)
+
+[node name="Timer" type="Timer" parent="." unique_id=1503151909]
+one_shot = true
+
+[node name="RayCastD" type="RayCast2D" parent="." unique_id=103066104]
+target_position = Vector2(0, 15)
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

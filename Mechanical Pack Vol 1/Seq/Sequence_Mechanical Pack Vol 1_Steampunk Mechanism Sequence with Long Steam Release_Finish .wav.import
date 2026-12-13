@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bm07p2ip8n2kn"
+path="res://.godot/imported/Sequence_Mechanical Pack Vol 1_Steampunk Mechanism Sequence with Long Steam Release_Finish .wav-5d7a6f9f1f320559a5be1f046694949f.sample"
+
+[deps]
+
+source_file="res://Music/Sound Effects/Mechanical Pack Vol 1/Seq/Sequence_Mechanical Pack Vol 1_Steampunk Mechanism Sequence with Long Steam Release_Finish .wav"
+dest_files=["res://.godot/imported/Sequence_Mechanical Pack Vol 1_Steampunk Mechanism Sequence with Long Steam Release_Finish .wav-5d7a6f9f1f320559a5be1f046694949f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

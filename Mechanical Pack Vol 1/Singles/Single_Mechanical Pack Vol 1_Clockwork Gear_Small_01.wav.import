@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://d1wmp0ajaa5ju"
+path="res://.godot/imported/Single_Mechanical Pack Vol 1_Clockwork Gear_Small_01.wav-e9d7bc150da4e0edba2c882a32ffa26f.sample"
+
+[deps]
+
+source_file="res://Music/Sound Effects/Mechanical Pack Vol 1/Singles/Single_Mechanical Pack Vol 1_Clockwork Gear_Small_01.wav"
+dest_files=["res://.godot/imported/Single_Mechanical Pack Vol 1_Clockwork Gear_Small_01.wav-e9d7bc150da4e0edba2c882a32ffa26f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
